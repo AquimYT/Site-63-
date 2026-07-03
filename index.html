@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SITE 63 — Secure. Contain. Protect.</title>
+<meta name="description" content="Site 63 is a professional Roblox SCP RP community built around immersive roleplay, leadership, and teamwork.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-mark">
+      <svg viewBox="0 0 100 100" fill="none">
+        <circle cx="50" cy="50" r="42" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+        <circle class="loader-ring" cx="50" cy="50" r="42" stroke="currentColor" stroke-width="1.5" stroke-dasharray="264" stroke-dashoffset="200" stroke-linecap="round"/>
+        <path d="M50 22v10M50 68v10M22 50h10M68 50h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="50" cy="50" r="14" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="50" cy="50" r="4" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="loader-word">SITE <span>63</span></div>
+    <div class="loader-status" id="loaderStatus">AUTHENTICATING CLEARANCE…</div>
+    <div class="loader-bar"><i id="loaderProgress"></i></div>
+  </div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- AMBIENT BACKGROUND -->
+<canvas id="bgCanvas" class="bg-canvas"></canvas>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-scanline" aria-hidden="true"></div>
+<div class="bg-vignette" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="20" cy="20" r="1.8" fill="currentColor"/>
+          <path d="M20 3v6M20 31v6M3 20h6M31 20h6" stroke="currentColor" stroke-width="1.4"/>
+        </svg>
+      </span>
+      <span class="brand-word">SITE <span>63</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#staff">Staff</a>
+      <a href="#community">Community</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="https://discord.gg/6vx2qRqn49" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Join Discord</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="clearance-tag reveal">
+        <span class="dot"></span>
+        FOUNDATION DATABASE ACCESS — LEVEL 3 CLEARANCE
+      </div>
+
+      <h1 class="hero-title reveal">
+        <span class="glitch" data-text="SITE 63">SITE 63</span>
+      </h1>
+
+      <p class="hero-tagline reveal">SECURE. CONTAIN. PROTECT.</p>
+
+      <p class="hero-sub reveal">
+        A professional Roblox SCP RP community built around immersive roleplay,
+        leadership, teamwork, and a welcoming player experience.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a href="https://discord.gg/6vx2qRqn49" target="_blank" rel="noopener" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.373-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.121.099.247.197.373.291a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.892.076.076 0 0 0-.04.106c.36.698.772 1.362 1.225 1.994a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.955 2.419-2.157 2.419zm7.974 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"/></svg>
+          Join Discord
+        </a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+
+      <div class="hero-terminal reveal" aria-hidden="true">
+        <div class="terminal-head">
+          <span class="terminal-dots"><i></i><i></i><i></i></span>
+          <span>SITE-63 // MAINFRAME</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">&gt;</span> query --status site-63</p>
+          <p class="out">FACILITY STATUS: <span class="ok">OPERATIONAL</span></p>
+          <p class="out">ACTIVE PERSONNEL: <span class="ok">300+</span></p>
+          <p class="out">CONTAINMENT BREACH: <span class="ok">NONE DETECTED</span></p>
+          <p><span class="prompt">&gt;</span> <span class="cursor">_</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue reveal" aria-hidden="true">
+      <span>SCROLL</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="doc-frame reveal">
+        <div class="doc-header">
+          <span>FILE // SITE-63</span>
+          <span>CLASSIFICATION: <b>UNRESTRICTED</b></span>
+        </div>
+        <div class="doc-body">
+          <span class="eyebrow">ABOUT THE FACILITY</span>
+          <h2>A community built on discipline and immersion</h2>
+          <p>
+            Site 63 is a Roblox SCP RP community dedicated to providing realistic
+            SCP roleplay, organized departments, active leadership, and enjoyable
+            events for all members. Every division operates with structure and
+            purpose — from field containment teams to research staff — creating
+            an experience that feels like a real Foundation site.
+          </p>
+          <p>
+            Whether you're here to roleplay, lead a department, or just hang out
+            with a great community, Site 63 is built to give every member a place
+            that matters.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY STATS -->
+  <section class="stats" id="community">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FACILITY METRICS</span>
+        <h2>Community overview</h2>
+        <p>Live snapshot of Site 63's community, staff, and operations.</p>
+      </div>
+
+      <div class="grid-stats">
+        <div class="stat-card reveal">
+          <span class="stat-icon">👥</span>
+          <span class="stat-value" data-count="300" data-suffix="+">0</span>
+          <span class="stat-label">Members</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-icon">🛡️</span>
+          <span class="stat-value-text">Great</span>
+          <span class="stat-label">Staff Team</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-icon">🤝</span>
+          <span class="stat-value-text">Friendly</span>
+          <span class="stat-label">Community</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-icon">🎮</span>
+          <span class="stat-value-text">Roblox</span>
+          <span class="stat-label">SCP RP</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-icon">📅</span>
+          <span class="stat-value-text">Active</span>
+          <span class="stat-label">Events</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-icon">⚡</span>
+          <span class="stat-value-text">Professional</span>
+          <span class="stat-label">Roleplay</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDERS / STAFF -->
+  <section class="founders" id="staff">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">LEADERSHIP</span>
+        <h2>Facility command staff</h2>
+        <p>The personnel responsible for Site 63's direction and daily operations.</p>
+      </div>
+
+      <div class="grid-2 founder-grid">
+        <article class="founder-card reveal">
+          <div class="founder-frame">
+            <div class="avatar-placeholder">
+              <svg viewBox="0 0 60 60" fill="none">
+                <circle cx="30" cy="22" r="10" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M10 52c3-11 12-17 20-17s17 6 20 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="clearance-chip">O5 CLEARANCE</span>
+          </div>
+          <div class="founder-info">
+            <span class="founder-role">FOUNDER</span>
+            <h3>Mr Cell</h3>
+            <p>Founder of Site 63. Responsible for the vision, leadership, and continued development of the community.</p>
+          </div>
+        </article>
+
+        <article class="founder-card reveal">
+          <div class="founder-frame">
+            <div class="avatar-placeholder">
+              <svg viewBox="0 0 60 60" fill="none">
+                <circle cx="30" cy="22" r="10" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M10 52c3-11 12-17 20-17s17 6 20 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="clearance-chip">O5 CLEARANCE</span>
+          </div>
+          <div class="founder-info">
+            <span class="founder-role">CO-FOUNDER</span>
+            <h3>TigerShark</h3>
+            <p>Co-Founder of Site 63. Helps manage the community, staff team, and daily operations.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">WHY SITE 63</span>
+        <h2>Built for serious roleplay</h2>
+        <p>Everything Site 63 runs on, from moderation to events.</p>
+      </div>
+
+      <div class="grid-4">
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 4l14 6v9c0 9-6 15.5-14 17-8-1.5-14-8-14-17v-9l14-6z" stroke="currentColor" stroke-width="1.4"/><path d="M14 20l4 4 8-9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Professional Staff</h3>
+          <p>Our experienced moderation team keeps the community safe and enjoyable.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="10" width="28" height="20" rx="3" stroke="currentColor" stroke-width="1.4"/><path d="M12 30v3M28 30v3M6 17h28" stroke="currentColor" stroke-width="1.4"/></svg>
+          </div>
+          <h3>Immersive Roleplay</h3>
+          <p>Experience realistic SCP Foundation operations and events.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="14" cy="16" r="5" stroke="currentColor" stroke-width="1.4"/><circle cx="27" cy="16" r="5" stroke="currentColor" stroke-width="1.4"/><path d="M4 33c1.5-6 6-9.5 10-9.5s8.5 3.5 10 9.5M20 33c1.5-6 6-9.5 10-9.5s6.5 2 8 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Community Driven</h3>
+          <p>Suggestions and feedback help shape the future of Site 63.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="7" y="6" width="26" height="28" rx="3" stroke="currentColor" stroke-width="1.4"/><path d="M7 15h26M14 6v-2M26 6v-2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="22" r="1.6" fill="currentColor"/><circle cx="20" cy="22" r="1.6" fill="currentColor"/><circle cx="26" cy="22" r="1.6" fill="currentColor"/><circle cx="14" cy="28" r="1.6" fill="currentColor"/></svg>
+          </div>
+          <h3>Events</h3>
+          <p>Regular trainings, operations, and roleplay scenarios.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN CTA -->
+  <section class="join" id="join">
+    <div class="container">
+      <div class="join-panel reveal">
+        <span class="eyebrow">ENLISTMENT OPEN</span>
+        <h2>Ready to join the Foundation?</h2>
+        <p>Site 63 is recruiting new personnel. Join our Discord to apply, meet the community, and get started.</p>
+        <a href="https://discord.gg/6vx2qRqn49" target="_blank" rel="noopener" class="btn btn-primary btn-lg btn-glow">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.373-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.121.099.247.197.373.291a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.892.076.076 0 0 0-.04.106c.36.698.772 1.362 1.225 1.994a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.955 2.419-2.157 2.419zm7.974 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"/></svg>
+          Join Discord
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">CONTACT</span>
+        <h2>Get in touch</h2>
+        <p>Questions, partnerships, or press inquiries — reach out through either channel below.</p>
+      </div>
+
+      <div class="grid-2 contact-grid">
+        <a href="mailto:fishydinogold@gmail.com" class="contact-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="5" y="9" width="30" height="22" rx="3" stroke="currentColor" stroke-width="1.4"/><path d="M6 12l14 11 14-11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">fishydinogold@gmail.com</span>
+        </a>
+
+        <a href="https://discord.gg/6vx2qRqn49" target="_blank" rel="noopener" class="contact-card reveal">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.373-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.121.099.247.197.373.291a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.892.076.076 0 0 0-.04.106c.36.698.772 1.362 1.225 1.994a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.955 2.419-2.157 2.419zm7.974 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"/></svg>
+          </div>
+          <span class="contact-label">Discord</span>
+          <span class="contact-value">discord.gg/6vx2qRqn49</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#top" class="brand brand-sm">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.4"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.4"/><circle cx="20" cy="20" r="1.8" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-word">SITE <span>63</span></span>
+    </a>
+    <p class="footer-copy">© 2026 Site 63. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#staff">Staff</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M8 12.5V3.5M8 3.5L3.5 8M8 3.5L12.5 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
